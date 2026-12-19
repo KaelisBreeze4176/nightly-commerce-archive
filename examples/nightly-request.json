@@ -1,0 +1,28 @@
+{
+  "snapshot_date": "2026-09-05",
+  "orders": [
+    {
+      "order_id": "ord-1042",
+      "customer_id": "cus-88",
+      "updated_at": "2026-09-05T23:41:00Z",
+      "checkout": {
+        "checkout_id": "chk-1042",
+        "completed_at": "2026-09-05T22:10:00Z",
+        "currency": "USD",
+        "total": "72.40"
+      },
+      "fulfillment": {
+        "fulfillment_id": "ful-1042",
+        "status": "shipped",
+        "carrier": "postal",
+        "tracking_number": "track-1042"
+      },
+      "receipt": {
+        "receipt_id": "rcpt-1042",
+        "issued_at": "2026-09-05T22:11:00Z",
+        "amount": "72.40"
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,19 @@
+# nightly-commerce-archive
+
+> A typed Python service that archives complete commerce orders to object storage each night.
+
+## What this repository proves
+
+User outcome: A testable replacement for a shell-driven nightly export, with explicit archive eligibility and rollback steps.
+Use case: nightly-commerce-snapshot
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.presign`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_nightly_snapshot.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
